@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>OTTO · Resumen Matinal</title>
+    <link>https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/</link>
+    <description>Canal privado con los audios matutinos de OTTO para Ricardo: noticias de trabajo (lunes y jueves) y macro semanal.</description>
+    <language>es-es</language>
+    <generator>OTTO build_feed.py</generator>
+    <lastBuildDate>Thu, 17 Dec 2026 07:26:28 +0100</lastBuildDate>
+    <atom:link href="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:title>OTTO · Resumen Matinal</itunes:title>
+    <itunes:author>OTTO</itunes:author>
+    <itunes:summary>Canal privado con los audios matutinos de OTTO para Ricardo: noticias de trabajo (lunes y jueves) y macro semanal.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>yes</itunes:block>
+    <itunes:image href="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/cover.jpg" />
+    <itunes:category text="Business">
+      <itunes:category text="Management" />
+    </itunes:category>
+    <image>
+      <url>https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/cover.jpg</url>
+      <title>OTTO · Resumen Matinal</title>
+      <link>https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/</link>
+    </image>
+    <item>
+      <title>Noticias de trabajo · jueves 17 de diciembre de 2026</title>
+      <itunes:title>Noticias de trabajo · jueves 17 de diciembre de 2026</itunes:title>
+      <description>Noticias de trabajo · jueves 17 de diciembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Noticias de trabajo · jueves 17 de diciembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 07:26:28 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-12-17-noticias-trabajo</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-12-17-noticias-trabajo.mp3" length="1015632" type="audio/mpeg" />
+      <itunes:duration>0:02:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Macro semanal · martes 15 de diciembre de 2026</title>
+      <itunes:title>Macro semanal · martes 15 de diciembre de 2026</itunes:title>
+      <description>Macro semanal · martes 15 de diciembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Macro semanal · martes 15 de diciembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 07:26:23 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-12-15-macro-semanal</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-12-15-macro-semanal.mp3" length="3297888" type="audio/mpeg" />
+      <itunes:duration>0:09:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Noticias de trabajo · lunes 14 de diciembre de 2026</title>
+      <itunes:title>Noticias de trabajo · lunes 14 de diciembre de 2026</itunes:title>
+      <description>Noticias de trabajo · lunes 14 de diciembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Noticias de trabajo · lunes 14 de diciembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 07:34:02 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-12-14-noticias-trabajo</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-12-14-noticias-trabajo.mp3" length="1084608" type="audio/mpeg" />
+      <itunes:duration>0:03:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Noticias de trabajo · jueves 10 de diciembre de 2026</title>
+      <itunes:title>Noticias de trabajo · jueves 10 de diciembre de 2026</itunes:title>
+      <description>Noticias de trabajo · jueves 10 de diciembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Noticias de trabajo · jueves 10 de diciembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 07:20:00 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-12-10-noticias-trabajo</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-12-10-noticias-trabajo.mp3" length="1011744" type="audio/mpeg" />
+      <itunes:duration>0:02:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Noticias de trabajo · lunes 7 de diciembre de 2026</title>
+      <itunes:title>Noticias de trabajo · lunes 7 de diciembre de 2026</itunes:title>
+      <description>Noticias de trabajo · lunes 7 de diciembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Noticias de trabajo · lunes 7 de diciembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 07:20:00 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-12-07-noticias-trabajo</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-12-07-noticias-trabajo.mp3" length="1028736" type="audio/mpeg" />
+      <itunes:duration>0:02:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Noticias de trabajo · lunes 30 de noviembre de 2026</title>
+      <itunes:title>Noticias de trabajo · lunes 30 de noviembre de 2026</itunes:title>
+      <description>Noticias de trabajo · lunes 30 de noviembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Noticias de trabajo · lunes 30 de noviembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 07:20:00 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-11-30-noticias-trabajo</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-11-30-noticias-trabajo.mp3" length="1026288" type="audio/mpeg" />
+      <itunes:duration>0:02:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Macro semanal · martes 3 de noviembre de 2026</title>
+      <itunes:title>Macro semanal · martes 3 de noviembre de 2026</itunes:title>
+      <description>Macro semanal · martes 3 de noviembre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Macro semanal · martes 3 de noviembre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Tue, 03 Nov 2026 07:20:00 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-11-03-macro-semanal</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-11-03-macro-semanal.mp3" length="3179180" type="audio/mpeg" />
+      <itunes:duration>0:08:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+    <item>
+      <title>Macro semanal · viernes 30 de octubre de 2026</title>
+      <itunes:title>Macro semanal · viernes 30 de octubre de 2026</itunes:title>
+      <description>Macro semanal · viernes 30 de octubre de 2026. Audio matutino de OTTO.</description>
+      <itunes:summary>Macro semanal · viernes 30 de octubre de 2026. Audio matutino de OTTO.</itunes:summary>
+      <pubDate>Fri, 30 Oct 2026 07:20:00 +0100</pubDate>
+      <guid isPermaLink="false">otto-resumen-matinal-2026-10-30-macro-semanal</guid>
+      <enclosure url="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/audio/2026-10-30-macro-semanal.mp3" length="3247632" type="audio/mpeg" />
+      <itunes:duration>0:09:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:block>yes</itunes:block>
+    </item>
+  </channel>
+</rss>
