@@ -14,12 +14,12 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>yes</itunes:block>
-    <itunes:image href="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/cover.jpg" />
+    <itunes:image href="https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/cover-otto-radio.jpg" />
     <itunes:category text="Business">
       <itunes:category text="Management" />
     </itunes:category>
     <image>
-      <url>https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/cover.jpg</url>
+      <url>https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/cover-otto-radio.jpg</url>
       <title>OTTO · Resumen Matinal</title>
       <link>https://ricruiz89.github.io/podcast-matinal/rm-8b9ceb45a9510c9b5b3a9ef8388200e4/</link>
     </image>
